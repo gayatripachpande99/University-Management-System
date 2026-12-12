@@ -1,0 +1,15 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local exports and backups
+*.bak
+*.tmp
+*.log
+
+# Do not commit credentials or local environment files
+.env
+*.pem
+*.key
